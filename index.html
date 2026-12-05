@@ -412,7 +412,7 @@ header nav .btn{display:none}
       <div class="club-layout">
         <div>
           <span class="emoji" aria-hidden="true">💷</span>
-          <h2>FREE Savings Club — coming soon</h2>
+          <h2>Join our FREE Savings Club</h2>
           <p>Discover more ways to make your money go further, straight to your inbox.</p>
           <ul class="club-list">
             <li>Latest grants and financial assistance</li>
@@ -423,14 +423,7 @@ header nav .btn{display:none}
           <strong>100% free — no membership fees.</strong>
           <p>Joining is optional. Everyone can use our website without registering.</p>
         </div>
-        <form class="club-form" id="club-form"><fieldset disabled style="border:0;padding:0;margin:0;min-width:0"><legend>Registration is not open yet</legend>
-          <label>First name (optional)<input type="text" autocomplete="given-name" placeholder="Your first name"></label>
-          <label>Email address<input type="email" autocomplete="email" placeholder="you@example.com" required></label>
-          <label class="consent"><input type="checkbox" required><span>I agree to receive Household Savings UK emails about savings, grants and promotional offers, including offers from partners. I can unsubscribe at any time.</span></label>
-          <button type="submit">Join the free Savings Club</button>
-          </fieldset><small>Registration will open after our mailing-list service is ready. Please do not enter personal information here.</small>
-          <p id="club-status" role="status" hidden></p>
-        </form>
+        <div class="club-form"><h3 style="margin-top:0">Sign up for free</h3><p>Receive Household Savings UK emails about grants, household savings and promotional offers, including offers from partners. Signing up is optional, and you can unsubscribe at any time.</p><a class="btn btn-primary" style="background:var(--teal);color:white;text-align:center;display:block" href="https://302da028.sibforms.com/serve/MUIFAOFUrc-D17h2iGr6y87wWcOs0FF2yaMXOLbiOxcIfwXHrW4_CV_iTwEAd2CaIgq1nzMolUPZs4eibtg7a-pc93QzOPCGKbqdF6jmFc1IBfDyMn0WlbgCKssJ8hCVLqHTU8ko41qDd8ww50FzMuAsFpkzfzBoQ3EpMLu2bfnE75_9ek-qTE2zNV4zjzV9_a14KYCXEYfkB5z4MA==">Join the free Savings Club</a><small>Our registration form is hosted by Brevo. After signing up, check your inbox to confirm your email address. Read our <a href="#privacy">privacy information</a> before subscribing.</small></div>
       </div>
     </section>
 
@@ -490,17 +483,11 @@ header nav .btn{display:none}
     <p><strong>Contact us</strong> — Customer enquiries and business partnerships<br><a href="mailto:householdsavingsuk@outlook.com" style="color:var(--teal);font-weight:700;overflow-wrap:anywhere">householdsavingsuk@outlook.com</a></p>
     <p><a href="#guides">Savings guides</a> · <a href="#about">About us</a> · <a href="#privacy">Privacy information</a> · <a href="#affiliate">Affiliate disclosure</a></p>
     <section id="affiliate"><h3>Affiliate disclosure</h3><p>There are currently no paid affiliate links or referral arrangements on this website. If introduced in future, commercial links will be clearly labelled and may earn us commission. Free support will remain accessible without purchasing anything. We do not guarantee savings or eligibility.</p></section>
-    <section id="privacy"><h3>Privacy information</h3><p>This information website has no active account registration, payment collection, advertising trackers or analytics scripts added by us. Calculator values are processed in your browser. Our hosting provider may process technical information such as IP addresses to deliver and secure the website. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p><p>If you choose to email us, your email address and message are used to respond to your enquiry. Please do not send sensitive personal, banking or benefits information. External websites have their own privacy policies. For privacy enquiries or requests concerning your personal information, email <a href="mailto:householdsavingsuk@outlook.com">householdsavingsuk@outlook.com</a>. You can also contact the <a href="https://ico.org.uk/">Information Commissioner's Office</a>.</p></section>
+    <section id="privacy"><h3>Privacy information</h3><p>This information website does not require a customer account and has no payment collection, advertising trackers or analytics scripts added by us. Optional Savings Club registration takes place on a separate Brevo-hosted form. If you subscribe, the information you submit, including your email address and any name you provide, is processed using Brevo to administer your subscription and send the savings and promotional emails you request. You can withdraw consent using the unsubscribe link in our emails or by contacting us. We intend to retain subscription information while needed to provide the service or honour unsubscribe requests. See Brevo's privacy information on its website. Calculator values are processed in your browser. Our hosting provider may process technical information such as IP addresses to deliver and secure the website. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p><p>If you choose to email us, your email address and message are used to respond to your enquiry. Please do not send sensitive personal, banking or benefits information. External websites have their own privacy policies. For privacy enquiries or requests concerning your personal information, email <a href="mailto:householdsavingsuk@outlook.com">householdsavingsuk@outlook.com</a>. You can also contact the <a href="https://ico.org.uk/">Information Commissioner's Office</a>.</p></section>
     <section id="partners"><h3>Business partnership enquiries</h3><p>We welcome enquiries from businesses offering affordable household products and services. No commercial partnerships are currently active. Contact <a href="mailto:householdsavingsuk@outlook.com?subject=Business%20partnership%20enquiry">our business email</a> for further information.</p></section>
   </footer>
 
   <script>
-    document.getElementById('club-form').addEventListener('submit',function(e){
-      e.preventDefault();
-      const status=document.getElementById('club-status');
-      status.hidden=false;
-      status.textContent='Registration is not open yet. Your details have not been saved or sent.';
-    });
     document.getElementById('calc').addEventListener('submit', function(e){
       e.preventDefault();
       const repair = Number(document.getElementById('repair').value);
