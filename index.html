@@ -278,6 +278,20 @@
     @media(max-width:560px){header nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px}header nav a:not(.btn){padding:10px 4px;font-size:12px;flex-direction:column;gap:4px}header nav .btn{grid-column:1/-1;justify-self:end}}
     #guides,#about,#privacy,#affiliate,#partners,#help,#calculator{scroll-margin-top:220px}
     footer a{color:var(--teal);overflow-wrap:anywhere}
+/* Compact header: preserve logo and navigation while freeing screen space. */
+header{padding-top:8px;padding-bottom:8px;gap:8px;position:relative}
+.brand-logo{padding:3px 6px;box-shadow:none}
+.brand-logo img{width:240px;max-width:100%;height:auto}
+header nav a:not(.btn){padding:7px 10px}
+header nav .btn{padding:8px 12px;font-size:14px}
+@media(max-width:560px){
+header{align-items:center;gap:8px;padding-top:8px;padding-bottom:10px}
+.brand-logo img{width:190px;max-width:100%}
+header nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;align-items:stretch}
+header nav a:not(.btn){padding:6px 3px;font-size:11px;flex-direction:row;gap:3px;min-height:38px}
+header nav .btn{display:none}
+}
+#guides,#about,#privacy,#affiliate,#partners,#help,#calculator,#savings-club{scroll-margin-top:16px}
 </style>
 </head>
 <body id="top">
