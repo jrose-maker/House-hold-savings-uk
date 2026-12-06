@@ -387,6 +387,13 @@ header nav .btn{display:none}
           <a href="https://www.gov.uk/find-local-council">Find your council</a>
         </article>
 
+        <article class="card card-green">
+          <span class="emoji" aria-hidden="true">🥫</span>
+          <h3>Food banks & emergency food</h3>
+          <p>Find food banks and independent food support in your own town or postcode area.</p>
+          <a href="#foodbanks">Find food help near you</a>
+        </article>
+
         <article class="card card-orange">
           <span class="emoji">📍</span>
           <h3>Newcastle & North East</h3>
@@ -394,6 +401,21 @@ header nav .btn{display:none}
           <a href="https://www.informationnow.org.uk/article/cost-of-living/">Find Newcastle support</a>
         </article>
       </div>
+    </section>
+
+    <section id="foodbanks" class="card card-green" style="scroll-margin-top:160px">
+      <h2>Find a food bank near you</h2>
+      <p>If you are struggling to afford food, free and confidential support may be available in your local area across the UK.</p>
+      <form id="foodbank-search" action="https://www.google.com/maps/search/" method="get">
+        <label for="foodbank-area">Enter your town or postcode</label>
+        <input id="foodbank-area" type="search" placeholder="e.g. Newcastle or NE1" required maxlength="100" autocomplete="off">
+        <button type="submit">Find local food banks</button>
+      </form>
+      <p><strong>Search trusted food support directories:</strong></p>
+      <p><a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank">Trussell – find a food bank by location</a></p>
+      <p><a href="https://foodaidnetwork.org.uk/our-members">Independent Food Aid Network – local independent food support</a></p>
+      <p><a href="https://www.gov.uk/find-local-council">Find your local council for emergency support</a></p>
+      <p>Some food banks require a referral or voucher. Check opening times, eligibility and how to access help before travelling. No Savings Club registration is required. The location search opens Google Maps and shares your search with Google; Household Savings UK does not collect or store your search.</p>
     </section>
 
     <section id="real-savings">
@@ -522,6 +544,8 @@ header nav .btn{display:none}
         result.textContent = 'Replacement is cheaper upfront by ' + fmt(saving) + '.';
       }
     });
-  document.getElementById('saving-form').addEventListener('submit',function(e){e.preventDefault();let annual=0;let used=0;const out=document.getElementById('saving-result');for(let i=0;i<5;i++){const a=document.getElementById('old'+i).value,b=document.getElementById('new'+i).value;if(a===''&&b==='')continue;if(a===''||b===''){out.textContent='Please enter both current and new costs for each expense you want to compare.';return;}annual+=(Number(a)-Number(b))*(i===0?52:12);used++;}if(!used){out.textContent='Enter at least one pair of costs.';return;}const net=annual-Number(document.getElementById('switch-cost').value||0);const fmt=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});out.textContent=annual>=0?'Estimated ongoing monthly saving: '+fmt(annual/12)+'. '+(net>=0?'First-year saving after fees: '+fmt(net):'First-year extra cost after fees: '+fmt(-net)):'Estimated ongoing monthly extra cost: '+fmt(-annual/12)+'. First-year extra cost including fees: '+fmt(-net);});</script>
+  document.getElementById('saving-form').addEventListener('submit',function(e){e.preventDefault();let annual=0;let used=0;const out=document.getElementById('saving-result');for(let i=0;i<5;i++){const a=document.getElementById('old'+i).value,b=document.getElementById('new'+i).value;if(a===''&&b==='')continue;if(a===''||b===''){out.textContent='Please enter both current and new costs for each expense you want to compare.';return;}annual+=(Number(a)-Number(b))*(i===0?52:12);used++;}if(!used){out.textContent='Enter at least one pair of costs.';return;}const net=annual-Number(document.getElementById('switch-cost').value||0);const fmt=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});out.textContent=annual>=0?'Estimated ongoing monthly saving: '+fmt(annual/12)+'. '+(net>=0?'First-year saving after fees: '+fmt(net):'First-year extra cost after fees: '+fmt(-net)):'Estimated ongoing monthly extra cost: '+fmt(-annual/12)+'. First-year extra cost including fees: '+fmt(-net);});
+  document.getElementById('foodbank-search').addEventListener('submit',function(e){e.preventDefault();const area=document.getElementById('foodbank-area').value.trim();if(!area)return;window.location.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('food banks near '+area+' UK');});
+</script>
 </body>
 </html>
