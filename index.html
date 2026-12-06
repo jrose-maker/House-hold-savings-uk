@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Household Savings UK | Free money-saving guides and household support</title>
-  <meta name="description" content="Free UK household savings guides: find grants, affordable appliances, repair advice, cheaper broadband and help with everyday bills.">
+  <meta name="description" content="Find UK food banks, free school uniforms, baby banks, supermarket offers, household grants, affordable appliances and help saving money on bills.">
   <style>
     *{box-sizing:border-box}
     :root{
@@ -304,6 +304,8 @@ header nav .btn{display:none}
     <nav>
       <a href="#help"><span aria-hidden="true">🤝</span> Find help</a>
       <a href="#calculator"><span aria-hidden="true">🧮</span> Calculator</a>
+      <a href="#essentials">Free essentials</a>
+      <a href="#supermarket-offers">Offers</a>
       <a href="#savings-club"><span aria-hidden="true">💷</span> Free Savings Club</a>
       <a class="btn btn-primary" href="#help">Start saving</a>
     </nav>
@@ -429,7 +431,28 @@ header nav .btn{display:none}
 <article class="card card-teal"><span class="emoji">💷</span><h3>Check money you could be entitled to</h3><p>Use a free independent benefits calculator and look for grants. Results depend on your circumstances and do not guarantee an award.</p><p><a href="https://benefits-calculator.turn2us.org.uk/">Free benefits calculator</a></p><p><a href="https://www.turn2us.org.uk/get-support/apply-for-grants">Find charitable grants</a></p></article>
 </div><small>These are independent resource links, not paid partnerships or exclusive deals.</small>
 </section>
-<section class="card calculator" id="monthly-savings">
+<section id="essentials" style="scroll-margin-top:160px">
+      <div class="intro"><div><h2>Free &amp; discounted essentials near you</h2><p>Find school uniforms, children's clothing, baby equipment and household furniture in your own area. Check free support first.</p></div></div>
+      <div class="card card-green">
+        <form id="essentials-search"><label for="essentials-area">Your town or postcode</label><input id="essentials-area" type="search" required maxlength="100" placeholder="e.g. NE1 or Manchester"><label for="essentials-type">What are you looking for?</label><select id="essentials-type" style="font:inherit;padding:12px;border:1px solid var(--border);border-radius:10px"><option>School uniform banks</option><option>Children's clothing banks</option><option>Baby banks</option><option>Furniture reuse charities</option></select><button type="submit">Find local support</button></form>
+        <p>This search opens Google Maps. Your search is shared with Google, not collected by Household Savings UK. Contact providers before travelling; eligibility, stock and referral requirements vary.</p>
+      </div>
+      <div class="grid" style="margin-top:18px">
+        <article class="card card-yellow"><h3>School uniforms</h3><p>Ask your school about uniform exchanges and check your council for grants or other help.</p><p><a href="https://www.ftct.org.uk/blog/school-uniform-bank-directory">UK uniform bank directory</a></p><p><a href="https://www.gov.uk/find-local-council">Find your local council</a></p></article>
+        <article class="card card-pink"><h3>Baby equipment &amp; children's clothes</h3><p>Find local baby banks for essentials. Check whether a referral is needed and ensure second-hand equipment meets current safety guidance.</p><a href="https://babybankalliance.org/baby-bank-map/">Find your nearest baby bank</a></article>
+        <article class="card card-blue"><h3>Furniture &amp; household goods</h3><p>Find affordable reuse goods and items offered free by local residents. Check condition, safety and collection costs.</p><p><a href="https://www.freecycle.org/">Freecycle local groups</a></p><p><a href="https://reuse-network.org.uk/">Reuse Network</a></p></article>
+      </div>
+    </section>
+    <section id="supermarket-offers" style="scroll-margin-top:160px">
+      <div class="intro"><div><h2>Supermarket offers &amp; voucher codes</h2><p>Check current offers before shopping. Compare unit prices, delivery charges and minimum spending requirements, and avoid buying more than you need.</p></div></div>
+      <div class="grid">
+        <article class="card card-green"><h3>Grocery offers</h3><p><a href="https://groceries.morrisons.com/promotions">Morrisons current offers</a></p><p><a href="https://www.tesco.com/groceries/">Tesco groceries</a></p><p><a href="https://www.sainsburys.co.uk/">Sainsbury's</a></p><p><a href="https://groceries.asda.com/">Asda groceries</a></p></article>
+        <article class="card card-yellow"><h3>Budget supermarkets</h3><p><a href="https://www.aldi.co.uk/">Aldi</a></p><p><a href="https://www.lidl.co.uk/">Lidl</a></p><p>Check each retailer's latest offers and local availability.</p></article>
+        <article class="card card-teal"><h3>Voucher codes &amp; savings</h3><p><a href="https://www.moneysavingexpert.com/deals/">MoneySavingExpert deals</a></p><p><a href="https://www.groupon.co.uk/discount-codes/categories/supermarkets">Supermarket voucher listings</a></p><p>Codes can expire or have restrictions. Confirm the final price at checkout. These are external resources, not commission-paying links.</p><a href="#savings-club">Join our free Savings Club for updates</a></article>
+      </div>
+    </section>
+
+    <section class="card calculator" id="monthly-savings">
 <h2>How much could you save each year?</h2><p>Enter your current costs and the realistic cheaper costs you have found. Leave unused rows blank. Food costs are weekly; other costs are monthly.</p>
 <form id="saving-form"><div class="saving-grid"><strong>Expense</strong><strong>Current (£)</strong><strong>New (£)</strong>
 <span>Food per week</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Food per week current cost" id="old0" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Food per week new cost" id="new0" placeholder="0"><span>Broadband per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Broadband per month current cost" id="old1" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Broadband per month new cost" id="new1" placeholder="0"><span>Mobile per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Mobile per month current cost" id="old2" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Mobile per month new cost" id="new2" placeholder="0"><span>Energy per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Energy per month current cost" id="old3" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Energy per month new cost" id="new3" placeholder="0"><span>Subscriptions per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Subscriptions per month current cost" id="old4" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Subscriptions per month new cost" id="new4" placeholder="0"></div>
@@ -557,6 +580,8 @@ header nav .btn{display:none}
     });
   document.getElementById('saving-form').addEventListener('submit',function(e){e.preventDefault();let annual=0;let used=0;const out=document.getElementById('saving-result');for(let i=0;i<5;i++){const a=document.getElementById('old'+i).value,b=document.getElementById('new'+i).value;if(a===''&&b==='')continue;if(a===''||b===''){out.textContent='Please enter both current and new costs for each expense you want to compare.';return;}annual+=(Number(a)-Number(b))*(i===0?52:12);used++;}if(!used){out.textContent='Enter at least one pair of costs.';return;}const net=annual-Number(document.getElementById('switch-cost').value||0);const fmt=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});out.textContent=annual>=0?'Estimated ongoing monthly saving: '+fmt(annual/12)+'. '+(net>=0?'First-year saving after fees: '+fmt(net):'First-year extra cost after fees: '+fmt(-net)):'Estimated ongoing monthly extra cost: '+fmt(-annual/12)+'. First-year extra cost including fees: '+fmt(-net);});
   document.getElementById('foodbank-search').addEventListener('submit',function(e){e.preventDefault();const area=document.getElementById('foodbank-area').value.trim();if(!area)return;window.location.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('food banks near '+area+' UK');});
+
+  document.getElementById('essentials-search').addEventListener('submit',function(e){e.preventDefault();const area=document.getElementById('essentials-area').value.trim();if(!area)return;window.location.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(document.getElementById('essentials-type').value+' near '+area+' UK');});
 </script>
 </body>
 </html>
