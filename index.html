@@ -292,7 +292,7 @@ header nav a:not(.btn){padding:6px 3px;font-size:11px;flex-direction:row;gap:3px
 header nav .btn{display:none}
 }
 #guides,#about,#privacy,#affiliate,#partners,#help,#calculator,#savings-club{scroll-margin-top:16px}
-</style>
+.saving-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;align-items:center}.saving-grid input{min-width:0;margin:0;padding:10px 6px}.saving-grid span{font-size:14px}.saving-grid strong{font-size:13px}#real-savings,#monthly-savings{scroll-margin-top:16px}</style>
 </head>
 <body id="top">
   <header>
@@ -316,7 +316,7 @@ header nav .btn{display:none}
         <h1>Save money<br>without the stress.</h1>
         <p>Check grants, compare repair costs, find affordable replacements and discover practical ways to cut household spending — all in one simple place.</p>
         <div class="hero-actions">
-          <a class="btn btn-secondary" href="#help">Find help now</a>
+          <a class="btn btn-secondary" href="#real-savings">Find savings now</a>
           <a class="btn btn-primary" href="#calculator">Compare repair costs</a>
         </div>
         <div class="pill-row">
@@ -396,7 +396,22 @@ header nav .btn{display:none}
       </div>
     </section>
 
-    <section id="guides">
+    <section id="real-savings">
+<h2>Start saving today</h2><p>Find real offers and free support directly from trusted providers. No membership needed. Prices, availability and eligibility can change; check the provider before buying.</p>
+<div class="grid">
+<article class="card card-yellow"><span class="emoji">🛒</span><h3>Save on your weekly food shop</h3><p>Compare your usual basket, check price per kilogram and avoid buying extras just to get a discount.</p><p><a href="https://www.which.co.uk/reviews/supermarkets/article/cheapest-supermarket-aPpYp9j1MFin">Compare supermarket prices with Which?</a></p><p><a href="https://www.tesco.com/shop/en-GB/promotions">Browse Tesco grocery offers</a></p></article>
+<article class="card card-green"><span class="emoji">🥕</span><h3>Free and discounted food</h3><p>Find surplus food locally. Olio connects people sharing food and other items; Too Good To Go sells discounted surplus food bags. Availability varies.</p><p><a href="https://olioapp.com/">Explore Olio</a></p><p><a href="https://www.toogoodtogo.com/en-gb">Find surplus food bags</a></p></article>
+<article class="card card-blue"><span class="emoji">📶</span><h3>Cheaper broadband and mobile</h3><p>Receiving qualifying benefits? You may be eligible for a lower-cost social tariff. Compare the full contract cost and check eligibility.</p><p><a href="https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs">See Ofcom's social tariff list</a></p></article>
+<article class="card card-pink"><span class="emoji">🛋️</span><h3>Find free household items</h3><p>Search local reuse groups for furniture, kitchen items and other essentials. Check condition, safety and collection costs.</p><p><a href="https://www.freecycle.org/">Find local Freecycle groups</a></p><p><a href="https://reuse-network.org.uk/">Find affordable reuse goods</a></p></article>
+<article class="card card-orange"><span class="emoji">🧺</span><h3>Help with essential appliances</h3><p>Before spending money on a fridge or washing machine, check whether you qualify for charitable help or local support.</p><p><a href="https://www.turn2us.org.uk/policy-campaigns-and-research/campaigns/livingwithoutcampaign/where-to-get-help">Find appliance and furniture support</a></p><p><a href="#calculator">Compare repair and replacement costs</a></p></article>
+<article class="card card-teal"><span class="emoji">💷</span><h3>Check money you could be entitled to</h3><p>Use a free independent benefits calculator and look for grants. Results depend on your circumstances and do not guarantee an award.</p><p><a href="https://benefits-calculator.turn2us.org.uk/">Free benefits calculator</a></p><p><a href="https://www.turn2us.org.uk/get-support/apply-for-grants">Find charitable grants</a></p></article>
+</div><small>These are independent resource links, not paid partnerships or exclusive deals.</small>
+</section>
+<section class="card calculator" id="monthly-savings">
+<h2>How much could you save each year?</h2><p>Enter your current costs and the realistic cheaper costs you have found. Leave unused rows blank. Food costs are weekly; other costs are monthly.</p>
+<form id="saving-form"><div class="saving-grid"><strong>Expense</strong><strong>Current (£)</strong><strong>New (£)</strong>
+<span>Food per week</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Food per week current cost" id="old0" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Food per week new cost" id="new0" placeholder="0"><span>Broadband per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Broadband per month current cost" id="old1" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Broadband per month new cost" id="new1" placeholder="0"><span>Mobile per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Mobile per month current cost" id="old2" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Mobile per month new cost" id="new2" placeholder="0"><span>Energy per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Energy per month current cost" id="old3" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Energy per month new cost" id="new3" placeholder="0"><span>Subscriptions per month</span><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Subscriptions per month current cost" id="old4" placeholder="0"><input type="number" min="0" step="0.01" inputmode="decimal" aria-label="Subscriptions per month new cost" id="new4" placeholder="0"></div>
+<label>One-off switching or exit costs (£)<input type="number" min="0" step="0.01" id="switch-cost" placeholder="0"></label><button type="submit">Calculate my savings</button><output id="saving-result" aria-live="polite">Your estimated savings will appear here.</output></form><small>Estimates assume costs remain unchanged for a year. Check contract price rises, exit fees and eligibility. Your entries stay in your browser.</small></section><section id="guides">
       <h2>Practical money-saving guides</h2>
       <p>Simple checks to make before spending money on everyday essentials.</p>
       <div class="grid">
@@ -507,6 +522,6 @@ header nav .btn{display:none}
         result.textContent = 'Replacement is cheaper upfront by ' + fmt(saving) + '.';
       }
     });
-  </script>
+  document.getElementById('saving-form').addEventListener('submit',function(e){e.preventDefault();let annual=0;let used=0;const out=document.getElementById('saving-result');for(let i=0;i<5;i++){const a=document.getElementById('old'+i).value,b=document.getElementById('new'+i).value;if(a===''&&b==='')continue;if(a===''||b===''){out.textContent='Please enter both current and new costs for each expense you want to compare.';return;}annual+=(Number(a)-Number(b))*(i===0?52:12);used++;}if(!used){out.textContent='Enter at least one pair of costs.';return;}const net=annual-Number(document.getElementById('switch-cost').value||0);const fmt=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});out.textContent=annual>=0?'Estimated ongoing monthly saving: '+fmt(annual/12)+'. '+(net>=0?'First-year saving after fees: '+fmt(net):'First-year extra cost after fees: '+fmt(-net)):'Estimated ongoing monthly extra cost: '+fmt(-annual/12)+'. First-year extra cost including fees: '+fmt(-net);});</script>
 </body>
 </html>
