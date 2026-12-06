@@ -303,7 +303,7 @@ header nav .btn{display:none}
     </a>
     <nav>
       <a href="#help"><span aria-hidden="true">🤝</span> Find help</a>
-      <a href="#calculator"><span aria-hidden="true">🧮</span> Calculator</a>
+      <a href="#calculator"><span aria-hidden="true">🔧</span> Appliance repairs</a>
       <a href="#essentials">Free essentials</a>
       <a href="#supermarket-offers">Offers</a>
       <a href="#savings-club"><span aria-hidden="true">💷</span> Free Savings Club</a>
@@ -319,7 +319,7 @@ header nav .btn{display:none}
         <p>Check grants, compare repair costs, find affordable replacements and discover practical ways to cut household spending — all in one simple place.</p>
         <div class="hero-actions">
           <a class="btn btn-secondary" href="#real-savings">Find savings now</a>
-          <a class="btn btn-primary" href="#calculator">Compare repair costs</a>
+          <a class="btn btn-primary" href="#calculator">Find local repair companies</a>
         </div>
         <div class="pill-row">
           <span class="pill">Free support links</span>
@@ -365,7 +365,7 @@ header nav .btn{display:none}
           <span class="emoji">🔧</span>
           <h3>Repair your appliance</h3>
           <p>Check your warranty first. Ask a qualified engineer for a total repair price including parts, labour and call-out fees.</p>
-          <a href="#calculator">Compare repair costs</a>
+          <a href="#calculator">Find local repair companies</a>
         </article>
 
         <article class="card card-green">
@@ -427,7 +427,7 @@ header nav .btn{display:none}
 <article class="card card-green"><span class="emoji">🥕</span><h3>Free and discounted food</h3><p>Find surplus food locally. Olio connects people sharing food and other items; Too Good To Go sells discounted surplus food bags. Availability varies.</p><p><a href="https://olioapp.com/">Explore Olio</a></p><p><a href="https://www.toogoodtogo.com/en-gb">Find surplus food bags</a></p></article>
 <article class="card card-blue"><span class="emoji">📶</span><h3>Cheaper broadband and mobile</h3><p>Receiving qualifying benefits? You may be eligible for a lower-cost social tariff. Compare the full contract cost and check eligibility.</p><p><a href="https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs">See Ofcom's social tariff list</a></p></article>
 <article class="card card-pink"><span class="emoji">🛋️</span><h3>Find free household items</h3><p>Search local reuse groups for furniture, kitchen items and other essentials. Check condition, safety and collection costs.</p><p><a href="https://www.freecycle.org/">Find local Freecycle groups</a></p><p><a href="https://reuse-network.org.uk/">Find affordable reuse goods</a></p></article>
-<article class="card card-orange"><span class="emoji">🧺</span><h3>Help with essential appliances</h3><p>Before spending money on a fridge or washing machine, check whether you qualify for charitable help or local support.</p><p><a href="https://www.turn2us.org.uk/policy-campaigns-and-research/campaigns/livingwithoutcampaign/where-to-get-help">Find appliance and furniture support</a></p><p><a href="#calculator">Compare repair and replacement costs</a></p></article>
+<article class="card card-orange"><span class="emoji">🧺</span><h3>Help with essential appliances</h3><p>Before spending money on a fridge or washing machine, check whether you qualify for charitable help or local support.</p><p><a href="https://www.turn2us.org.uk/policy-campaigns-and-research/campaigns/livingwithoutcampaign/where-to-get-help">Find appliance and furniture support</a></p><p><a href="#calculator">Find local appliance repairs</a></p></article>
 <article class="card card-teal"><span class="emoji">💷</span><h3>Check money you could be entitled to</h3><p>Use a free independent benefits calculator and look for grants. Results depend on your circumstances and do not guarantee an award.</p><p><a href="https://benefits-calculator.turn2us.org.uk/">Free benefits calculator</a></p><p><a href="https://www.turn2us.org.uk/get-support/apply-for-grants">Find charitable grants</a></p></article>
 </div><small>These are independent resource links, not paid partnerships or exclusive deals.</small>
 </section>
@@ -460,7 +460,7 @@ header nav .btn{display:none}
       <h2>Practical money-saving guides</h2>
       <p>Simple checks to make before spending money on everyday essentials.</p>
       <div class="grid">
-        <article class="card card-teal"><h3>Save money on washing machine repairs</h3><p>Check your guarantee and the manufacturer's troubleshooting instructions first. Note the model and error code. Ask a qualified repairer for a written total including parts, labour, call-out and VAT. Compare that with the delivered and installed cost of a replacement. Never open electrical panels or attempt unsafe repairs.</p><a href="#calculator">Use our free cost calculator</a></article>
+        <article class="card card-teal"><h3>Save money on washing machine repairs</h3><p>Check your guarantee and the manufacturer's troubleshooting instructions first. Note the model and error code. Ask a qualified repairer for a written total including parts, labour, call-out and VAT. Compare that with the delivered and installed cost of a replacement. Never open electrical panels or attempt unsafe repairs.</p><a href="#calculator">Find local repair companies</a></article>
         <article class="card card-green"><h3>Buy affordable refurbished appliances</h3><p>Compare the total cost including delivery, installation and removal of your old machine. Ask about testing, warranty, returns and energy consumption. Check whether a reuse charity can help before buying new.</p><a href="https://reuse-network.org.uk/">Find reuse organisations</a></article>
         <article class="card card-blue"><h3>Reduce broadband and phone bills</h3><p>Check your contract end date, exit charges and the speed or data you actually need. People receiving certain benefits may qualify for cheaper social tariffs. Check eligibility directly with the provider before switching.</p><a href="https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs">Ofcom social tariff guide</a></article>
         <article class="card card-yellow"><h3>Check benefits and household support</h3><p>Even if you work, you may qualify for support depending on your household circumstances. Use a free benefits checker and ask your council about local help. Never pay an upfront fee to someone promising a guaranteed grant.</p><a href="https://www.gov.uk/check-benefits-financial-support">Check available support on GOV.UK</a></article>
@@ -498,22 +498,18 @@ header nav .btn{display:none}
       <p>Secure checkout provided by Stripe. Contributions are entirely optional. All our resources remain free to use.</p>
     </section>
 
-    <section class="card calculator" id="calculator">
-      <h2>Repair or replace?</h2>
-      <p>Use this quick calculator to compare upfront costs. It’s simple, friendly and doesn’t ask for any personal details.</p>
-      <form id="calc">
-        <label>
-          Full repair cost (£)
-          <input id="repair" type="number" min="0" step="0.01" required placeholder="e.g. 95">
-        </label>
-        <label>
-          Replacement including delivery and installation (£)
-          <input id="replacement" type="number" min="0" step="0.01" required placeholder="e.g. 350">
-        </label>
-        <button type="submit">Compare costs</button>
-        <output id="result" aria-live="polite">Your result will appear here.</output>
+    <section class="card calculator" id="calculator" style="scroll-margin-top:160px">
+      <h2>Find affordable appliance repairs near you</h2>
+      <p>Choose your broken appliance and enter your town or postcode to find local repair companies across the UK.</p>
+      <form id="appliance-repair-search">
+        <label for="repair-appliance">Which appliance needs repairing?</label>
+        <select id="repair-appliance" style="font:inherit;padding:12px;border:1px solid var(--border);border-radius:10px"><option>Washing machine</option><option>Tumble dryer</option><option>Fridge freezer</option><option>Cooker or oven</option><option>Dishwasher</option></select>
+        <label for="repair-area">Your town or postcode</label>
+        <input id="repair-area" type="search" required maxlength="100" placeholder="e.g. Newcastle or NE1">
+        <button type="submit">Find local repair companies</button>
       </form>
-      <small>Also consider safety, expected lifespan, energy use and warranty. If an appliance is unsafe, stop using it and seek qualified help. <a href="https://www.electricalsafetyfirst.org.uk/">Electrical safety advice</a>.</small>
+      <p>Check your warranty first. Ask for a full quote including call-out charges, parts, labour and any guarantee before booking. Compare quotes and customer reviews.</p>
+      <small>Search results open in Google Maps and are not vetted or price-checked by us. Your search is shared with Google, not collected by Household Savings UK. If an appliance is unsafe, stop using it and seek qualified help. <a href="https://www.electricalsafetyfirst.org.uk/">Electrical safety advice</a>.</small>
     </section>
 
     <section>
@@ -559,25 +555,7 @@ header nav .btn{display:none}
   </footer>
 
   <script>
-    document.getElementById('calc').addEventListener('submit', function(e){
-      e.preventDefault();
-      const repair = Number(document.getElementById('repair').value);
-      const replacement = Number(document.getElementById('replacement').value);
-      const fmt = n => n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});
-      const result = document.getElementById('result');
-
-      if (repair === replacement) {
-        result.textContent = 'Both options have the same upfront cost.';
-        return;
-      }
-
-      const saving = Math.abs(repair - replacement);
-      if (repair < replacement) {
-        result.textContent = 'Repair is cheaper upfront by ' + fmt(saving) + '.';
-      } else {
-        result.textContent = 'Replacement is cheaper upfront by ' + fmt(saving) + '.';
-      }
-    });
+    document.getElementById('appliance-repair-search').addEventListener('submit',function(e){e.preventDefault();const area=document.getElementById('repair-area').value.trim();if(!area)return;window.location.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(document.getElementById('repair-appliance').value+' repair companies near '+area+' UK');});
   document.getElementById('saving-form').addEventListener('submit',function(e){e.preventDefault();let annual=0;let used=0;const out=document.getElementById('saving-result');for(let i=0;i<5;i++){const a=document.getElementById('old'+i).value,b=document.getElementById('new'+i).value;if(a===''&&b==='')continue;if(a===''||b===''){out.textContent='Please enter both current and new costs for each expense you want to compare.';return;}annual+=(Number(a)-Number(b))*(i===0?52:12);used++;}if(!used){out.textContent='Enter at least one pair of costs.';return;}const net=annual-Number(document.getElementById('switch-cost').value||0);const fmt=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});out.textContent=annual>=0?'Estimated ongoing monthly saving: '+fmt(annual/12)+'. '+(net>=0?'First-year saving after fees: '+fmt(net):'First-year extra cost after fees: '+fmt(-net)):'Estimated ongoing monthly extra cost: '+fmt(-annual/12)+'. First-year extra cost including fees: '+fmt(-net);});
   document.getElementById('foodbank-search').addEventListener('submit',function(e){e.preventDefault();const area=document.getElementById('foodbank-area').value.trim();if(!area)return;window.location.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('food banks near '+area+' UK');});
 
